@@ -1,0 +1,8 @@
+$ python3 check_artifacts.py
+
+CONTEXT.md terms: Notification, Important Event, Recipient, Actor, Mention, Unread, Read
+fresh-agent plan reuses 6/7 glossary terms: Notification, Important Event, Recipient, Actor, Unread, Read
+plan has 8 numbered steps
+OK transcripts cover /grill-me, /grill-with-docs, the grilling skill call, and the fresh-agent handoff
+
+[exit code 0]
